@@ -1,3 +1,5 @@
-[![Download ZIP](https://img.shields.io/badge/Download-ZIP-blue?style=for-the-badge&logo=google-chrome)](../../archive/refs/heads/main.zip)
-[![Download CRX](https://img.shields.io/badge/Download-CRX-green?style=for-the-badge&logo=google-chrome)](./extension.crx)
-[![Stars](https://img.shields.io/github/stars/Omkesh599/OM-s-Safer-fraud-website-detector?style=for-the-badge)](https://github.com/Omkesh599/OM-s-Safer-fraud-website-detector)
+<p align="center">
+  <a href="../../archive/refs/heads/main.zip">
+    <img src="https://img.shields.io/badge/⬇️%20Download%20OM%20Safer%20Checker-Click%20Here-blue?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=1f6feb" height="60">
+  </a>
+</p>
